@@ -1,0 +1,19 @@
+metric,value
+ontology_file,/Users/Aritha/Downloads/Doctoral Thesis/ESW2027/Experiments/makedatasets/Onto-NELL.owl
+ontology_triples,5519
+explicit_subclass_axioms,332
+explicit_subproperty_axioms,935
+object_like_properties_with_domain_range,894
+distinct_declared_domain_range_class_pairs,648
+distinct_source_target_class_pairs,590
+connected_adjacent_level_pairs,84
+min_levels,2
+max_levels_setting,unlimited
+only_maximal_class_chains,False
+require_no_cross_side_class_reuse,True
+class_chains,100
+maximal_class_chains,76
+class_chains_with_complete_property_hierarchy,40
+class_chains_without_complete_property_hierarchy,60
+concrete_complete_subproperty_chains,70
+longest_equal_depth_class_chain_levels,3

@@ -1,0 +1,3 @@
+levels,subclass_hops_each_side,class_chains,maximal_class_chains,class_chains_with_full_subproperty_chain,class_chains_without_full_subproperty_chain,concrete_full_subproperty_chains
+2,1,82,58,34,48,52
+3,2,18,18,6,12,18
