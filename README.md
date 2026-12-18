@@ -1,0 +1,1 @@
+Experiments on Assessing the Impact of Class and Property Hierarchical Context on Zero-Shot Non-Taxonomic Relation Generation using Large Language Models<img width="468" height="71" alt="image" src="https://github.com/user-attachments/assets/a4af64b0-17be-4c05-9574-a63ccf5bcf37" />
