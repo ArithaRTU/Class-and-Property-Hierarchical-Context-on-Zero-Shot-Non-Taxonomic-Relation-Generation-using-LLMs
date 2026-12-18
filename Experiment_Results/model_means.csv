@@ -1,0 +1,4 @@
+model,exact_match,hit_at_1,hit_at_5,gold_recall_at_1,gold_recall_at_5,reciprocal_rank,best_gold_cosine,valid_output,adjacent_expected_hierarchy_recovery_rate,adjacent_expected_hierarchy_recovery_at5_rate,llm_proxy_specialization_rate,known_subproperty_chain_recovery_rate,fraction_chains_all_levels_hit_at_1,fraction_chains_all_levels_exact
+gpt-6.1-terra,0.011848,0.346964,0.771163,0.290565,0.699099,0.539437,0.627877,0.985441,0.153673,0.501499,0.338795,0.150000,0.113913,0.002174
+gpt-6-luna,0.009823,0.331134,0.780804,0.290758,0.708765,0.530539,0.626594,0.975063,0.088456,0.466267,0.388535,0.070652,0.072174,0.000000
+gpt-6-sol,0.007214,0.325495,0.763290,0.276532,0.692050,0.520384,0.639673,0.985042,0.092954,0.451274,0.386492,0.107609,0.084348,0.000870
